@@ -3,9 +3,13 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+ "scripts": {
+  "lint": "eslint .",
+  "format": "prettier --write .",
+  "test": "jest --coverage",
+  "build": "echo 'Compilando el proyecto...'",
+  "docs": "jsdoc -c jsdoc.json"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
